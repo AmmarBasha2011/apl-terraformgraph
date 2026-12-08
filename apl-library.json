@@ -1,0 +1,20 @@
+{
+  "name": "terraformgraph",
+  "package": "terraformgraph",
+  "version": "1.0.0",
+  "title": "مكتبة terraformgraph — مكتبة terraformgraph للغة APL للغة APL",
+  "description": "مكتبة terraformgraph للغة APL. كلمات عربية للغة APL تلف حزمة terraformgraph.",
+  "entry": "terraformgraph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "terraformgraph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "terraformgraph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-terraformgraph"
+}
